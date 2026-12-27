@@ -4,7 +4,9 @@ import 'package:theme/theme.dart';
 import '../app/app_model.dart';
 import '../data/names.dart';
 import '../engine/engine.dart';
+import '../vrat/observance.dart';
 import 'format.dart';
+import 'upcoming_page.dart';
 
 /// First month of the swipeable calendar: January 1950.
 const _firstYear = 1950;
@@ -204,14 +206,24 @@ class _DayCell extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.colors;
     final t = info.tithi;
-    final purnima = t == 14, amavasya = t == 29, ekadashi = t == 10 || t == 25;
-    final Color? marker = purnima
-        ? c.warning
-        : amavasya
-            ? c.info
-            : ekadashi
-                ? c.success
-                : null;
+    final obs = m.on(info.date);
+    final hasFestival = obs.any((o) => o.kind == ObsKind.festival);
+    final hasEkadashi = obs.any((o) => o.kind == ObsKind.ekadashi) || (m.all.isEmpty && (t == 10 || t == 25));
+    final purnima = obs.any((o) => o.kind == ObsKind.purnima) || t == 14;
+    final amavasya = obs.any((o) => o.kind == ObsKind.amavasya) || t == 29;
+    final Color? marker = hasFestival
+        ? c.accent
+        : purnima
+            ? c.warning
+            : amavasya
+                ? c.info
+                : hasEkadashi
+                    ? c.success
+                    : obs.isNotEmpty
+                        ? kindStatus(obs.first.kind) == UiStatus.info
+                            ? c.info
+                            : c.accent
+                        : null;
     return Padding(
       padding: const EdgeInsets.all(1.5),
       child: InkWell(
@@ -281,6 +293,7 @@ class _Legend extends StatelessWidget {
       spacing: UiSpace.lg,
       runSpacing: UiSpace.xs,
       children: [
+        item(c.accent, m.t('Festival', 'पर्व')),
         item(c.warning, m.t('Purnima', 'पूर्णिमा')),
         item(c.info, m.t('Amavasya', 'अमावस्या')),
         item(c.success, m.t('Ekadashi', 'एकादशी')),

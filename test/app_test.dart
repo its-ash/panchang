@@ -42,9 +42,9 @@ void main() {
       ..physicalSize = const Size(800, 3200) // tall, so every list row is built
       ..devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    await tester.pumpWidget(PanchangApp(model: model));
+    await tester.pumpWidget(AlmanacApp(model: model));
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Panchang'), findsWidgets);
+    expect(find.text('Almanac'), findsWidgets);
     expect(find.text('Sunrise'), findsOneWidget);
     model.hindi = true;
     await tester.pump(const Duration(milliseconds: 300));

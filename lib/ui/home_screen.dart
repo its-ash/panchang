@@ -6,6 +6,7 @@ import 'calendar_page.dart';
 import 'muhurat_page.dart';
 import 'panchang_page.dart';
 import 'settings_screen.dart';
+import 'upcoming_page.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -22,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final m = AppScope.of(context);
     return UiShell(
       appBar: UiAppBar(
-        title: m.t('Panchang', 'पंचांग'),
+        title: m.t('Almanac', 'पंचांग'),
         actions: [
           UiIconButton(
             Icons.settings_rounded,
@@ -34,6 +35,7 @@ class _HomeScreenState extends State<HomeScreen> {
       items: [
         UiNavItem(Icons.today_outlined, m.t('Today', 'आज'), selectedIcon: Icons.today_rounded),
         UiNavItem(Icons.calendar_month_outlined, m.t('Calendar', 'कैलेंडर'), selectedIcon: Icons.calendar_month_rounded),
+        UiNavItem(Icons.event_outlined, m.t('Fasts', 'व्रत'), selectedIcon: Icons.event_rounded),
         UiNavItem(Icons.schedule_outlined, m.t('Muhurat', 'मुहूर्त'), selectedIcon: Icons.schedule_rounded),
       ],
       index: _tab,
@@ -41,6 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
       pages: [
         const PanchangPage(),
         CalendarPage(onOpenDay: () => setState(() => _tab = 0)),
+        const UpcomingPage(),
         const MuhuratPage(),
       ],
     );

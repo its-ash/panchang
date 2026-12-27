@@ -1,5 +1,5 @@
 name: panchang
-description: "Panchang: offline daily Hindu almanac for your city."
+description: "Almanac: offline Hindu lunar calendar, daily panchang, muhurat, fasting dates, festivals and reminders."
 publish_to: 'none'
 version: 1.0.7+8
 
@@ -13,6 +13,8 @@ dependencies:
     path: ../theme
   geolocator: ^14.1.2
   shared_preferences: ^2.5.6
+  flutter_local_notifications: ^22.3.3
+  timezone: ^0.11.2
 
 dev_dependencies:
   flutter_test:

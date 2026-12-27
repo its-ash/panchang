@@ -9,11 +9,12 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final model = await AppModel.load();
   WidgetSync(model).push();
-  runApp(PanchangApp(model: model));
+  runApp(AlmanacApp(model: model));
+  model.refresh();
 }
 
-class PanchangApp extends StatelessWidget {
-  const PanchangApp({super.key, required this.model});
+class AlmanacApp extends StatelessWidget {
+  const AlmanacApp({super.key, required this.model});
 
   final AppModel model;
 
@@ -21,10 +22,10 @@ class PanchangApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return AppScope(
       model: model,
-      child: UiApp(
-        title: 'Panchang',
-        accent: const Color(0xFFE8590C), // saffron
-        home: const HomeScreen(),
+      child: const UiApp(
+        title: 'Almanac',
+        accent: Color(0xFFC2410C),
+        home: HomeScreen(),
       ),
     );
   }

@@ -6,6 +6,7 @@ import '../data/names.dart';
 import '../engine/engine.dart';
 import 'format.dart';
 import 'location_screen.dart';
+import 'upcoming_page.dart';
 
 /// The day's panchang: tithi, nakshatra, yoga, karana, sun and moon times,
 /// month and year.
@@ -24,6 +25,13 @@ class PanchangPage extends StatelessWidget {
         const DateBar(),
         const UiGap(UiSpace.md),
         _Hero(p: p),
+        if (m.on(day).isNotEmpty) ...[
+          const UiGap(UiSpace.lg),
+          UiListGroup(
+            header: m.t('Fasts and festivals', 'व्रत और पर्व'),
+            children: [for (final o in m.on(day)) ObservanceTile(o, showDate: false)],
+          ),
+        ],
         const UiGap(UiSpace.lg),
         UiListGroup(
           header: m.t('Five limbs of the day', 'आज के पंचांग के पाँच अंग'),
