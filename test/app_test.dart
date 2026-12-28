@@ -44,7 +44,7 @@ void main() {
     addTearDown(tester.view.reset);
     await tester.pumpWidget(AlmanacApp(model: model));
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Almanac'), findsWidgets);
+    expect(find.text('Panchang'), findsWidgets);
     expect(find.text('Sunrise'), findsOneWidget);
     model.hindi = true;
     await tester.pump(const Duration(milliseconds: 300));

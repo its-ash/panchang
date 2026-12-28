@@ -159,7 +159,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           const UiGap(UiSpace.lg),
           const UiAppearanceSection(),
           const UiGap(UiSpace.lg),
-          UiUpdateSection(storeId: 'almanac', header: m.t('Updates', 'अपडेट')),
+          UiUpdateSection(storeId: 'panchang', header: m.t('Updates', 'अपडेट')),
         ],
       ),
     );

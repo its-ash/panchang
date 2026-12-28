@@ -1,4 +1,4 @@
-# Almanac (store id: almanac / package: com.itsash.panchang)
+# Panchang (store id: almanac / package: com.itsash.panchang)
 
 Unified offline Hindu lunar calendar, daily panchang, muhurat timings, fasting dates and festival reminders (combines former `panchang` and `vrat`). Keeps Android `applicationId` `com.itsash.panchang` so existing installs update in place.
 

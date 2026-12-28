@@ -23,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final m = AppScope.of(context);
     return UiShell(
       appBar: UiAppBar(
-        title: m.t('Almanac', 'पंचांग'),
+        title: m.t('Panchang', 'पंचांग'),
         actions: [
           UiIconButton(
             Icons.settings_rounded,

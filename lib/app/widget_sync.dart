@@ -59,7 +59,7 @@ class WidgetSync {
     }
     return jsonEncode({
       'place': m.place.label,
-      'msg': m.t('Open Almanac to update', 'अपडेट के लिए पंचांग खोलें'),
+      'msg': m.t('Open Panchang to update', 'अपडेट के लिए पंचांग खोलें'),
       'days': out,
     });
   }

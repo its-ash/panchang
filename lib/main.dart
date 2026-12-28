@@ -23,7 +23,7 @@ class AlmanacApp extends StatelessWidget {
     return AppScope(
       model: model,
       child: const UiApp(
-        title: 'Almanac',
+        title: 'Panchang',
         accent: Color(0xFFC2410C),
         home: HomeScreen(),
       ),

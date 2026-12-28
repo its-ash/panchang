@@ -2,9 +2,9 @@
 <resources>
     <string name="widget_description">Today\'s tithi, nakshatra, sunrise, sunset and Rahu Kaal.</string>
     <string name="vrat_widget_description">The next fast or festival, and the two after it.</string>
-    <string name="widget_stale">Open Almanac to update</string>
+    <string name="widget_stale">Open Panchang to update</string>
     <string name="widget_today">Today</string>
     <string name="widget_tomorrow">Tomorrow</string>
     <string name="widget_in_days">in %1$d days</string>
-    <string name="widget_empty">Open Almanac to update</string>
+    <string name="widget_empty">Open Panchang to update</string>
 </resources>

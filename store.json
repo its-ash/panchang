@@ -1,11 +1,11 @@
 {
-  "id": "almanac",
-  "name": "Almanac",
-  "repo": "its-ash/almanac",
+  "id": "panchang",
+  "name": "Panchang",
+  "repo": "its-ash/panchang",
   "package": "com.itsash.panchang",
   "tagline": "Offline Hindu lunar calendar, daily panchang, muhurat, fasting dates and festival reminders.",
-  "description": "Almanac combines the daily Hindu panchang and fasting/festival calendar in one offline app: tithi with end times, nakshatra, yoga, karana, sunrise, sunset, moonrise, Rahu Kaal, Abhijit and Choghadiya muhurats, plus Ekadashi (with Hari Vasara and parana window), Pradosh, Sankashti, Purnima, Amavasya and 44 Hindu festivals with customizable evening and morning reminders and two home-screen widgets. Calculated entirely on your phone in English and Hindi.",
+  "description": "Panchang combines the daily Hindu panchang and fasting/festival calendar in one offline app: tithi with end times, nakshatra, yoga, karana, sunrise, sunset, moonrise, Rahu Kaal, Abhijit and Choghadiya muhurats, plus Ekadashi (with Hari Vasara and parana window), Pradosh, Sankashti, Purnima, Amavasya and 44 Hindu festivals with customizable evening and morning reminders and two home-screen widgets. Calculated entirely on your phone in English and Hindi.",
   "category": "Lifestyle",
   "icon": "assets/icon/logo-1024.png",
-  "homepage": "https://almanac.itsash.in/"
+  "homepage": "https://panchang.itsash.in/"
 }
